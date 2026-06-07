@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-vault-bg text-vault-ink;
+}
+
+.panel {
+  @apply bg-vault-panel border border-vault-edge rounded-lg;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-md border border-vault-edge px-3 py-1.5 text-sm font-medium hover:border-vault-accent transition-colors;
+}
+
+.btn-accent {
+  @apply bg-vault-accent text-black border-vault-accent hover:opacity-90;
+}
+
+.input {
+  @apply w-full rounded-md bg-vault-bg border border-vault-edge px-3 py-2 text-sm focus:outline-none focus:border-vault-accent;
+}
+
+.label {
+  @apply block text-xs uppercase tracking-wide text-vault-muted mb-1;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-semibold;
+}
